@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Veri Seti (Çok büyük, GitHub'a sığmaz)
+yol_hasar_dataset/
+yol_hasar_dataset_enhanced/
+ana_klasor/
+*.zip
+
+# Model Ağırlıkları (Büyük dosyalar)
+*.pt
+*.pth
+*.h5
+best.pt
+last.pt
+
+# Eğitim Çıktıları
+runs/
+*.cache
+
+# Streamlit
+.streamlit/
+
+# Log dosyaları
+*.log

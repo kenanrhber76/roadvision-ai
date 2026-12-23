@@ -1,0 +1,16 @@
+# RoadVision AI - Yol Hasarı Tespit Veri Seti Yapılandırması
+# Oluşturulma: 22 Aralık 2026
+
+# Veri setinin kök dizini (Windows için tırnak içinde yazıyoruz, boşluk var)
+path: "C:/Users/Kenan Rehber/Desktop/yol-hasar-tespiti/yol_hasar_dataset"
+
+# Eğitim ve doğrulama alt klasörleri (path'e göreli)
+train: images/train
+val: images/val
+
+# Sınıf sayısı ve isimleri (analyze.py çıktısıyla birebir eşleşiyor)
+nc: 3
+names:
+  0: pothole
+  1: crack
+  2: manhole
